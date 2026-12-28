@@ -36,6 +36,23 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 Step 1: Create a resource group in Azure
 
+1. Navigate to the Microsoft Azure Portal
+2. Sign in using your Microsoft AZURE account.
+3. In the search bar at the top of the Azure Portal, type Resource group
+4. Select Resource groups from the search results.
+5. Click + Create
+6. Select your Azure subscription
+7. Enter RG-osTicket as the resource group name.
+8. Select your preferred region.
+9. Click Review + Create.
+10. Once validation passes, click Create.
+
+<img width="3024" height="4032" alt="IMG_3618" src="https://github.com/user-attachments/assets/4ea61317-026d-4427-a510-3a4455d55176" />
+
+<img width="3024" height="4032" alt="IMG_3619" src="https://github.com/user-attachments/assets/d6aca161-28fe-4d03-b268-e99d20d962f8" />
+
+<img width="3024" height="4032" alt="IMG_3617" src="https://github.com/user-attachments/assets/90f54575-e6a2-43aa-b21c-5e7bab88ed34" />
+
 ![image](https://github.com/user-attachments/assets/1f53cbee-c9d3-40d9-8229-d3f2a167dfd0)
 
 
@@ -66,7 +83,9 @@ Step 3: Open Remote Desktop Connection App
 -Log in with the credentials created during the virtual machine configuration process.
 -Select 'Yes' to connect to your VM
 
-![image](https://github.com/user-attachments/assets/IMG_3434.heic)
+![image]<img width="3024" height="4032" alt="IMG_3435" src="https://github.com/user-attachments/assets/d9a1722b-efac-47b6-a24a-fab3b70450e6" />
+
+
 
 
 
