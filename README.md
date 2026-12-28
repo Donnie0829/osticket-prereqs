@@ -47,6 +47,9 @@ Step 1: Create a resource group in Azure
 9. Click Review + Create.
 10. Once validation passes, click Create.
 
+<img width="3024" height="4032" alt="IMG_3620" src="https://github.com/user-attachments/assets/6a43a486-8ae6-4499-b67d-042d6df03246" />
+
+
 <img width="3024" height="4032" alt="IMG_3618" src="https://github.com/user-attachments/assets/4ea61317-026d-4427-a510-3a4455d55176" />
 
 <img width="3024" height="4032" alt="IMG_3619" src="https://github.com/user-attachments/assets/d6aca161-28fe-4d03-b268-e99d20d962f8" />
