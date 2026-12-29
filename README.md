@@ -72,11 +72,20 @@ Step 2: Create a Windows 10 Pro Virtual Machine (VM)
 - Choose your usernamde and password
 - Check the box for Licensing
 - Click Review + Create
-  
-![image](https://github.com/user-attachments/assets/5b6126b2-dc43-4e4d-af80-605e96b41655)
-![image](https://github.com/user-attachments/assets/efbcccbd-609c-4cda-b022-9c6b627d42f7)
-![image](https://github.com/user-attachments/assets/f39c69a2-9e55-4df3-8074-ea2b4bf4b4d8)
 
+<img width="3024" height="4032" alt="IMG_3437" src="https://github.com/user-attachments/assets/a579caac-3a35-4cee-bd56-183fc1c64db2" />
+
+<img width="3024" height="4032" alt="IMG_3420" src="https://github.com/user-attachments/assets/a645088f-881b-4e1f-a191-4b2d0bdd38ac" />
+
+<img width="3024" height="4032" alt="IMG_3421" src="https://github.com/user-attachments/assets/cf670a27-e796-4f36-8898-4d8f11aa739f" />
+
+<img width="3024" height="4032" alt="IMG_3422" src="https://github.com/user-attachments/assets/f7d9e9fb-01b9-492f-ab4c-88581a1f970e" />
+
+  <img width="3024" height="4032" alt="IMG_3423" src="https://github.com/user-attachments/assets/f2856740-ba9d-4f90-bb43-748f013060a7" />
+  
+<img width="3024" height="4032" alt="IMG_3424" src="https://github.com/user-attachments/assets/a29adc5a-b1c5-4305-8807-064366949da3" />
+
+<img width="3024" height="4032" alt="IMG_3425" src="https://github.com/user-attachments/assets/5ac0248a-ab12-4ebd-ab0d-5989fd2b1533" />
 
 
 Step 3: Open Remote Desktop Connection App
