@@ -111,16 +111,35 @@ Step 3: Connect to the Virtual Machine Using Remote Desktop
 
 <img width="3024" height="4032" alt="IMG_3441" src="https://github.com/user-attachments/assets/67536649-a509-46ff-97ce-108bd69091f5" />
 
-Step 4: Install/Enable IIS in Windows with CGI and Common HTTP features
+Step 4: Install and Enable Internet Information Services (IIS)
 
-- Right click on the "start/windows" icon, click run, and enter "control"
-- Click on 'Programs'
-- Click the blue hyperlink that says "Turn Windows features on or off"
-- Select Internet Information Services (IIS) -> World Wide Web Services -> Application Development Features (click the plus sign to [x] CGI) -> Common HTTP Features (click the plus sign to [x] all.)
-- Click 'Ok'
+1. Inside the virtual machine, right click the Windows Start button.
+2. Select Run.
+3. Type control and click ok.
+4. Select Programs.
+5. Click Turn Windows features on or off.
+6. Expand Internet Information Services.
+7. Expand World Wide Web Services
+8. Expand Application Development Featuresand enable CGI
+9. Expand Common HHTP Features and enable the required features.
+10. Click ok to install IIS.
+11. Open a web browser and navigate to http:localhost to verify that IIS is working.
 
-![image](https://github.com/user-attachments/assets/a480d6b3-9d71-4ead-95cb-48c57020c3f7)
+<img width="4284" height="3242" alt="IMG_3458" src="https://github.com/user-attachments/assets/2e6b16ac-9566-4608-8a6c-fe098256ccf1" />
 
+<img width="4284" height="5712" alt="IMG_3459" src="https://github.com/user-attachments/assets/732663d2-2cc3-456e-a625-5badddc3986a" />
+
+<img width="4284" height="5712" alt="IMG_3460" src="https://github.com/user-attachments/assets/67db4b13-04a1-41d2-865e-73cbe0b11548" />
+
+<img width="3024" height="4032" alt="IMG_3462" src="https://github.com/user-attachments/assets/e33d94b8-7e89-4e83-8f58-422ca25a32b6" />
+
+<img width="3024" height="4032" alt="IMG_3463" src="https://github.com/user-attachments/assets/89f4147d-bba6-459d-8812-305a2a9f9f5d" />
+
+<img width="3024" height="4032" alt="IMG_3464" src="https://github.com/user-attachments/assets/c8611cf5-4032-410d-8455-ef353b93253c" />
+
+<img width="4284" height="5712" alt="IMG_3465" src="https://github.com/user-attachments/assets/94438a7e-db69-4e7b-a3d1-67a7c2bfc780" />
+
+<img width="3024" height="4032" alt="IMG_3467" src="https://github.com/user-attachments/assets/0943a630-6884-4896-9ef5-5208b8869028" />
 
 
 Step 5: Open the Installation files page 
