@@ -88,23 +88,28 @@ Step 2: Create a Windows 10 Pro Virtual Machine (VM)
 <img width="3024" height="4032" alt="IMG_3425" src="https://github.com/user-attachments/assets/5ac0248a-ab12-4ebd-ab0d-5989fd2b1533" />
 
 
-Step 3: Open Remote Desktop Connection App
+Step 3: Connect to the Virtual Machine Using Remote Desktop
 
--Copy and paste the Public IP Address into the Remote Desktop Connection 
--Click 'Connect'
--Log in with the credentials created during the virtual machine configuration process.
--Select 'Yes' to connect to your VM
+1. Navigate to Virtual machines within the Azure Portal.
+2. Select VM- osTicket.
+3. Locate the Public IP address on the virtual machine's Overview page.
+4. Copy the public IP address
+5. Open the Remote Desktop application on your computer.
+6. Enter the public IP address in the computer or PC name field.
+7. Click Connect.
+8. Enter the username and password created during Step 2.
+9. Accept the certificate prompt after confirming you are connecting to your VM.
+10. Verify that the Windows desktop is displayed.
 
-![image]<img width="3024" height="4032" alt="IMG_3435" src="https://github.com/user-attachments/assets/d9a1722b-efac-47b6-a24a-fab3b70450e6" />
+<img width="3024" height="4032" alt="IMG_3437" src="https://github.com/user-attachments/assets/e502c1d1-c431-4ce7-9f69-88ccdd1053ce" />
 
+<img width="3024" height="4032" alt="IMG_3438" src="https://github.com/user-attachments/assets/4717549d-1155-4582-80c6-79cb6ecfec9c" />
 
+<img width="3024" height="4032" alt="IMG_3439" src="https://github.com/user-attachments/assets/ed25e67d-a602-430b-8303-5ddd3b0718d6" />
 
+<img width="3024" height="4032" alt="IMG_3440" src="https://github.com/user-attachments/assets/dab98632-2f1f-4b23-976c-ef07e9e1f6f2" />
 
-
-
-![image](https://github.com/user-attachments/assets/54367482-5d1e-4e72-b545-b28426df0109)
-
-
+<img width="3024" height="4032" alt="IMG_3441" src="https://github.com/user-attachments/assets/67536649-a509-46ff-97ce-108bd69091f5" />
 
 Step 4: Install/Enable IIS in Windows with CGI and Common HTTP features
 
