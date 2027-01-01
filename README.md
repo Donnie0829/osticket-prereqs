@@ -1,4 +1,4 @@
-\<p align="center">
+
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
@@ -150,18 +150,35 @@ Step 5: Open the Installation files page
 - Download and install VC_redist.x86.exe.
 - Download and install MySQL 5.5.62
 
-![image](https://github.com/user-attachments/assets/3b398afe-916d-4731-b670-a3ca73cf1fbe)
+<img width="3024" height="4032" alt="IMG_3471" src="https://github.com/user-attachments/assets/b89d74b4-eaaf-4f65-8ec4-648115e011c9" />
 
+<img width="3024" height="4032" alt="IMG_3479" src="https://github.com/user-attachments/assets/252f2427-105b-4eb0-8c3b-aa9f62bb69ee" />
 
-Note: When PHP 7.3.8 is finished downloading, create a folder on Windows (C:) and name it 'PHP'-> right click the PHP 7.3.8 file -> Extract all -> Browse -> This PC -> Windows (C:) -> PHP -> Select Folder -> Extract
+<img width="3024" height="4032" alt="IMG_3480" src="https://github.com/user-attachments/assets/1cbf4dca-8a1a-427f-924e-bc58ea70dda5" />
 
-![image](https://github.com/user-attachments/assets/6c57d332-8ee3-494f-a0de-89805b3d8b99)
+<img width="3024" height="4032" alt="IMG_3482" src="https://github.com/user-attachments/assets/c829845b-c497-4e75-baf4-cec5a95e8b6d" />
 
+<img width="3024" height="4032" alt="IMG_3483" src="https://github.com/user-attachments/assets/30c66af6-a8ea-4304-9d51-81fdcd142d9c" />
 
-Note: When downloading MySQL, choose 'Typical' as your set up type -> continue installation and set up credentials -> select 'Standard Configuration' -> select next -> choose your password (the username will automatically be 'root') -> Execute and finish 
+<img width="3024" height="4032" alt="IMG_3484" src="https://github.com/user-attachments/assets/f0fd5fe3-4a12-4550-a7b5-478cb5bfa068" />
 
-![image](https://github.com/user-attachments/assets/a65ac180-23a9-470d-92c9-84530390d99a)
+<img width="3024" height="4032" alt="IMG_3486" src="https://github.com/user-attachments/assets/91b661d2-a60f-4195-be08-ddcdf60a0174" />
 
+<img width="3024" height="4032" alt="IMG_3487" src="https://github.com/user-attachments/assets/12cebaa6-b55d-437b-8209-bea4a8a95499" />
+
+<img width="3024" height="4032" alt="IMG_3506" src="https://github.com/user-attachments/assets/95f91688-65d8-40cd-b03d-7e0be07a07ea" />
+
+<img width="3024" height="4032" alt="IMG_3507" src="https://github.com/user-attachments/assets/3c64a820-d3d9-4380-ad15-41a263ecbff6" />
+
+<img width="3024" height="4032" alt="IMG_3510" src="https://github.com/user-attachments/assets/8e6f19b7-afc5-476e-991e-4d070131cc94" />
+
+<img width="3024" height="4032" alt="IMG_3511" src="https://github.com/user-attachments/assets/0681c56d-dff0-4ccc-8ab2-3ad2ea3cd20e" />
+
+<img width="3024" height="4032" alt="IMG_3514" src="https://github.com/user-attachments/assets/20e676c4-4c5a-47bf-a283-0cbe428c5a00" />
+
+<img width="3024" height="4032" alt="IMG_3515" src="https://github.com/user-attachments/assets/1366debf-1386-4c62-91b7-159a0fd77ddf" />
+
+<img width="3024" height="4032" alt="IMG_3517" src="https://github.com/user-attachments/assets/1c7373e1-8ade-43ec-bcd3-225b246b93a2" />
 
 
 Step 6: Open IIS as a Admin
