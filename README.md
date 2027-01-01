@@ -1,3 +1,4 @@
+<img width="1512" height="2016" alt="IMG_6328" src="https://github.com/user-attachments/assets/0862a807-2ec7-4bc8-b581-18f780b56f76" />
 
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
@@ -312,10 +313,17 @@ Step 10: Configure the osTicket Configuration File
 8. Configure temporary write permissions for the IIS application identity so the installer can update the configuration file.
 9. Click Apply, then OK.
 
+<img width="1512" height="2016" alt="IMG_6328" src="https://github.com/user-attachments/assets/21e7bb95-6a62-4864-a680-d06bd0d94da3" />
+
+<img width="1512" height="2016" alt="IMG_6329" src="https://github.com/user-attachments/assets/4ea9a8eb-db2a-4e79-b6b8-1df118dd5560" />
+
+<img width="1512" height="2016" alt="IMG_6330" src="https://github.com/user-attachments/assets/6d018238-808d-4ad6-9dcf-d914c9bc3e57" />
+
+<img width="1512" height="2016" alt="IMG_6331" src="https://github.com/user-attachments/assets/6df8ca1c-5b06-4755-9b74-47388ad1a54e" />
+
+<img width="1512" height="2016" alt="IMG_6332" src="https://github.com/user-attachments/assets/0207b980-7bbf-49b9-bcc2-fab2b6ae0970" />
 
 
-
-![image](https://github.com/user-attachments/assets/20cacd3e-b483-4b29-9285-3510c6c30882)
 
 
 
