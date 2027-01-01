@@ -181,23 +181,41 @@ Step 5: Open the Installation files page
 <img width="3024" height="4032" alt="IMG_3517" src="https://github.com/user-attachments/assets/1c7373e1-8ade-43ec-bcd3-225b246b93a2" />
 
 
-Step 6: Open IIS as a Admin
+Step 6: Register PHP in IIS
 
-- Click start and type in IIS in the search bar -> right click on IIS app and click 'Run as administrator'
-- Register PHP from within the IIS app
-- Click on PHP Manager
-- Select blue hyperlink that says 'Register new PHP version'
-- Click on PHP mANAGER -> Register new PHP version -> This PC -> PHP -> php-cgi -> open -> click 'Ok'
-- Go back to the home page in the IIS app and click "Restart"
+1. Search for the Internet Information Services (IIS) Manager.
+2. Right-click the application and select 'Run as administrator'.
+3. Select the server from the Connections panel.
+4. Double-click PHP Manager.
+5. Select Register new PHP version
+6. Browse to C:\PHP\php-cgi.exe.
+7. Click Open, then OK.
 
-  ![image](https://github.com/user-attachments/assets/a2711dce-9062-461f-8253-5944b80e02c1)
+<img width="3024" height="4032" alt="IMG_3527" src="https://github.com/user-attachments/assets/b574bdce-5b2a-4692-8d19-bd791343a496" />
 
-  ![image](https://github.com/user-attachments/assets/e46b4733-cc20-4007-81a8-218b27f23f84)
+ <img width="3024" height="4032" alt="IMG_3528" src="https://github.com/user-attachments/assets/e10edd37-936f-4e9f-afe2-575cf78d1771" />
 
-  ![image](https://github.com/user-attachments/assets/f74207f1-7bed-4e26-9de7-66270ec61b46)
+ <img width="3024" height="4032" alt="IMG_3529" src="https://github.com/user-attachments/assets/691c5b70-6aa6-41ea-8d34-0c612b5b2564" />
 
+ <img width="3024" height="4032" alt="IMG_3530" src="https://github.com/user-attachments/assets/04d7b9ce-106f-4b88-ac8e-bbdfa1f75120" />
 
+  <img width="3024" height="4032" alt="IMG_3531" src="https://github.com/user-attachments/assets/bfd593a3-cd57-47a6-9db8-599fd43fde52" />
 
+  <img width="3024" height="4032" alt="IMG_3532" src="https://github.com/user-attachments/assets/11a054de-6f3e-420e-841e-7326a5e2f4f4" />
+
+  <img width="3024" height="4032" alt="IMG_3533" src="https://github.com/user-attachments/assets/bc96796c-fb4e-4070-98c6-f0270c794420" />
+
+  <img width="3024" height="4032" alt="IMG_3534" src="https://github.com/user-attachments/assets/517507cf-090b-40d9-bb53-00101da043c5" />
+
+ <img width="3024" height="4032" alt="IMG_3535" src="https://github.com/user-attachments/assets/ecd0ab7b-d9d4-46ba-818c-a164649e2144" />
+ 
+ <img width="3024" height="4032" alt="IMG_3536" src="https://github.com/user-attachments/assets/36180f0f-e647-426e-922b-605e7b76827c" />
+
+  <img width="3024" height="4032" alt="IMG_3537" src="https://github.com/user-attachments/assets/9a6eb8db-7cdf-45b3-88d6-57aa34bf8f7a" />
+
+  <img width="3024" height="4032" alt="IMG_3538" src="https://github.com/user-attachments/assets/62feb191-a2ea-4d9a-a5e5-6e5f2c3cc4cf" />
+
+  
   Step 7: Download and Install osTicket v1.15.8
 
   - When the osTicket file has downloaded, open the osTicket file
