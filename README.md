@@ -248,28 +248,33 @@ Step 6: Register PHP in IIS
 <img width="3024" height="4032" alt="IMG_3555" src="https://github.com/user-attachments/assets/6ed18d6c-8c08-42a4-9ac4-365a4e17fbe5" />
 
 
-Step 8: Go back to IIS app
+Step 8: Access osTicket Through IIS
 
-- Click 'Restart'
-- Go to Sites (left margin) -> Default Websites -> osTicket -> click "Browse *:80" (blue hyperlink on in the right margin)
-- Webpage to osTicket should open
+1. Open IIS Manager
+2. Select the server and click Restart
+3. Expand Sites in the Connections panel.
+4. Expand Default Web Site.
+5. Select osTicket
+6. Click 'Browse :80 (http)' in the Actions panel.
+7. Verify that the osTicket installation page opens in there browser.
 
-  ![image](https://github.com/user-attachments/assets/0fa35efe-3baa-4eca-adc8-35ba4100c03a)
+<img width="3024" height="4032" alt="IMG_3556" src="https://github.com/user-attachments/assets/f2195c0a-2ed7-46c1-9c65-36749032fb54" />
 
-  ![image](https://github.com/user-attachments/assets/2af7faea-eaf2-4d0f-97ff-ded3309b7ebf)
+<img width="3024" height="4032" alt="IMG_3557" src="https://github.com/user-attachments/assets/e8502532-1dd3-40aa-bd59-eb042a0456f2" />
+
+<img width="3024" height="4032" alt="IMG_3559" src="https://github.com/user-attachments/assets/9795f723-66a9-4c8a-a04d-62ba962c1ea0" />
+
+<img width="3024" height="4032" alt="IMG_3560" src="https://github.com/user-attachments/assets/578b49ac-4f02-441b-ab39-eb635dc77195" />
 
 
 Note: If the webpage gives you an error, something is incorrect
 
 
+Step 9: Enable Required PHP Extensions
 
-Step 9: Enable extensions
-
-- Go back to IIS app -> Sites -> Default Websites -. osTicket
-- Double click on PHP Manager
-- Click the blue hyperlink that says 'Enable or Disable an extension'
-- Enable (right click each to enable); php_imap.dll, php_intl.dll, and php_opcache.dll
-- Refresh osTicket webpage in order to review the enabled extentions
+1. Return to IIS Manager.
+2. Expand Sites, then Default Web Site.
+3. Select osTicket
 
 
 ![image](https://github.com/user-attachments/assets/4d14ae91-15ff-47be-9237-d6b2353fcb3b)
@@ -326,20 +331,6 @@ Step 11: Continue Setting up OsTicket (click 'Continue' at the bottom
 
 
   Congratulations, osTicket has been installed successfully!
-
-
-  ![image](https://github.com/user-attachments/assets/95ddba7b-08aa-4757-a7c9-7263f8f08920)
-
-
-
-
-  Step 12; Clean up
-
-  - Go to Files Explorer
-  - Go to Windows (C) -> inetpub -> wwwroot -> osTicket -> setup (right click and delete)
-  - Set Permissions to 'Read' only: Go to Windows (C) -> inetpub -> wwwroot -> osTicket -> include -> os-config.php -> right click and go to Properties -> Security -> Advanced -> Double click 'Everyone' -> deselect 'Full control' , 'Modify' , and 'Write' -> and Apply
- 
-
 
 
 Step 13: Test your osTicket log in credentials
