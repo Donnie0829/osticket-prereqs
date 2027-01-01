@@ -323,38 +323,59 @@ Step 10: Configure the osTicket Configuration File
 
 <img width="1512" height="2016" alt="IMG_6332" src="https://github.com/user-attachments/assets/0207b980-7bbf-49b9-bcc2-fab2b6ae0970" />
 
+<img width="1512" height="2016" alt="IMG_6342" src="https://github.com/user-attachments/assets/009d4663-e38e-4d97-8b2b-9221bd495a1e" />
+
+<img width="1512" height="2016" alt="IMG_6343" src="https://github.com/user-attachments/assets/b141f432-d0fb-46b5-85f7-f3b7d417fabc" />
 
 
+Step 11: Create the osTicket Database
 
+1. Download and install HeidiSQL.
+2. Launch HeidiSQL
+3. Click New to create a database session.
+4. Configure the connection.
+5. Click Open.
+6. Right-click the connected database session.
+7. Select Create new, then Database.
+8. Enter osTicket as the database name.
+9. Click OK.
 
-Step 11: Continue Setting up OsTicket (click 'Continue' at the bottom
+<img width="1512" height="2016" alt="IMG_6349" src="https://github.com/user-attachments/assets/fce04263-5c5f-40e6-80d4-04ffd7bf17ce" />
 
-- Help Desk Name: Donnie's Help Desk
-- Email: donniehall0412@gmail.com (Receives email from customers)
-- Name; Donnie
-- Last name: Hall
-- Email address: me@donniehall.tech (can be any email address)
-- Username: adminuser
-- Password: Choose your own
-- Download and install HeidiSQL
-- Open HeidiSQL will
-- Click 'New' at the bottom left,
-- Enetr root password that was created when we downloaded MySQL
-- Connect to the session
-- Create a database called 'osTicket' in Heidi SQL -> right click where it says 'Unnamed' in bold -> Create New -> Datbase -> type 'osTicket' in the Name field
-- Continue on to the Database Settings on the osTicket webpage:
-   - MySQL Database: enter 'osTicket' (databse we just created in HeidiSQL)
-   - MySQL Username: root
-   - MySQL Password: Password that was created when we downloaded MySQL
-   - Click 'Install Now!'
+ <img width="960" height="1280" alt="IMG_6353" src="https://github.com/user-attachments/assets/26140f68-a67d-45d1-ad34-05c55f122e46" />
+
+ <img width="1512" height="2016" alt="IMG_6354" src="https://github.com/user-attachments/assets/156b99cd-b700-4003-a62a-6282c34ec46d" />
  
-  ![image](https://github.com/user-attachments/assets/6d40caab-3f9f-4abf-8783-f04073c13c76)
+<img width="1512" height="2016" alt="IMG_6355" src="https://github.com/user-attachments/assets/29f2624b-f4b0-484f-8833-0632b1d3ef16" />
 
-  ![image](https://github.com/user-attachments/assets/6112a3f8-29d2-4fb2-9f98-32b463209bed)
+<img width="1512" height="2016" alt="IMG_6356" src="https://github.com/user-attachments/assets/6f52b780-8413-4665-a4f6-def426b35639" />
 
-  ![image](https://github.com/user-attachments/assets/65c62e6a-2eb8-40a5-b434-9d3660ac21ef)
+<img width="1547" height="2063" alt="IMG_6366" src="https://github.com/user-attachments/assets/7f7ac463-7e3c-483a-834d-68a402bacb97" />
 
-  ![image](https://github.com/user-attachments/assets/60712b61-c55f-4623-8f06-bb553ab549e6)
+<img width="1547" height="2063" alt="IMG_6367" src="https://github.com/user-attachments/assets/96e48340-2664-4dc7-9838-08708e4f85b3" />
+
+<img width="960" height="1280" alt="IMG_6368" src="https://github.com/user-attachments/assets/a899efb3-b9d4-4b6d-b957-a12caa4e022f" />
+
+<img width="1547" height="2063" alt="IMG_6370" src="https://github.com/user-attachments/assets/c9e54b45-628b-433d-abd8-da5479f7390b" />
+
+
+Step 12: Complete the osTicket Installation
+
+1. Return to the osTicket installation page.
+2. Click Continue.
+3. Complete the help desk configuration
+4. Click Install Now
+5. Verify that the successful confirmation page appears.
+
+<img width="1547" height="2063" alt="IMG_6372" src="https://github.com/user-attachments/assets/49ec6b26-6bf3-4a88-ab64-187e9453c380" />
+
+<img width="1512" height="2016" alt="IMG_6373" src="https://github.com/user-attachments/assets/48ed5a8a-2a27-4af0-ab4f-7cce5ccdb886" />
+
+<img width="1512" height="2016" alt="IMG_6374" src="https://github.com/user-attachments/assets/92a43189-2d47-440d-bc56-5303db6a2e24" />
+
+<img width="1512" height="2016" alt="IMG_6375" src="https://github.com/user-attachments/assets/92bb09b0-7f05-4a55-a0e8-0960bbba587f" />
+
+<img width="3024" height="4032" alt="IMG_6376" src="https://github.com/user-attachments/assets/7c4ace3d-c974-473f-94ef-a52fde5b340b" />
 
 
 
