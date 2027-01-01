@@ -382,13 +382,22 @@ Step 12: Complete the osTicket Installation
   Congratulations, osTicket has been installed successfully!
 
 
-Step 13: Test your osTicket log in credentials
+Step 13: Verify the osTicket Installation
 
-- Click on http://localhost/osTicket/scp under 'Your Staff Control Panel'
-- Enetr log in credentials
-- Congrats, you have successfully logged into osTicket
+1. Open a web browser inside the virtual machine.
+2. Navigate to http://localhost/osTicket/scp.
+3. Enter the administrator credentials craeted during installation
+4. Click Log In.
+5. Verify that the osTicket Staff Control Panel is displayed.
+6. Navigate to http://localhost/osTicket to verify that the customer- facing support portal is accessible.
 
+<img width="1512" height="2016" alt="IMG_6379" src="https://github.com/user-attachments/assets/a4d3fedc-dbdb-42e0-a375-e1dce98bdc9e" />
 
+<img width="1512" height="2016" alt="IMG_6380" src="https://github.com/user-attachments/assets/5a12fedd-3439-4bf9-89dd-676d430ffd19" />
+
+<img width="2109" height="2812" alt="IMG_6381" src="https://github.com/user-attachments/assets/00a2f08a-8a35-494b-8968-5103ece4a5da" />
+
+<img width="2109" height="2812" alt="IMG_6382" src="https://github.com/user-attachments/assets/12c8b9d4-0aa9-42c3-816e-8f3d41009878" />
 
 
 
