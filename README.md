@@ -1,4 +1,4 @@
-<img width="1512" height="2016" alt="IMG_6328" src="https://github.com/user-attachments/assets/0862a807-2ec7-4bc8-b581-18f780b56f76" />
+
 
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
