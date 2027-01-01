@@ -274,25 +274,45 @@ Step 9: Enable Required PHP Extensions
 
 1. Return to IIS Manager.
 2. Expand Sites, then Default Web Site.
-3. Select osTicket
+3. Select osTicket.
+4. Double-click PHP Manager.
+5. Select Enable or disable and extension
+6. Locate and enable extensions: (php_imap.dll, php_intl.dll, php_opcache.dll)
+
+<img width="3024" height="4032" alt="IMG_6317" src="https://github.com/user-attachments/assets/da74f578-361b-4ca1-b38a-271af389b9e6" />
+
+<img width="3024" height="4032" alt="IMG_6318" src="https://github.com/user-attachments/assets/363e84c2-5c3d-4937-84d5-7e73dcc72358" />
+
+<img width="1512" height="2016" alt="IMG_6319" src="https://github.com/user-attachments/assets/54eaa4b4-4d82-4565-b478-dadd7a9d2636" />
+
+<img width="1512" height="2016" alt="IMG_6320" src="https://github.com/user-attachments/assets/24174c8f-fdb6-40e1-9572-25d304f67281" />
+
+<img width="1512" height="2016" alt="IMG_6321" src="https://github.com/user-attachments/assets/cc5a7bb0-7fd8-4f2a-8470-328df58c91e8" />
+
+<img width="1512" height="2016" alt="IMG_6322" src="https://github.com/user-attachments/assets/f37bbfcd-d947-4aaf-b16e-e8b8f9d226f9" />
+
+<img width="1512" height="2016" alt="IMG_6323" src="https://github.com/user-attachments/assets/6e1140eb-13aa-4f60-aa9c-50b2322966cf" />
+
+<img width="3024" height="4032" alt="IMG_6324" src="https://github.com/user-attachments/assets/24ae4c4c-20d9-45ae-9270-62d833c79304" />
+
+<img width="1512" height="2016" alt="IMG_6325" src="https://github.com/user-attachments/assets/e8b77d1e-5a19-4ed4-a9e7-eba2e737536d" />
+
+<img width="3024" height="4032" alt="IMG_6326" src="https://github.com/user-attachments/assets/9d7d060f-b283-4f47-9d64-dfcdb9495bb3" />
 
 
-![image](https://github.com/user-attachments/assets/4d14ae91-15ff-47be-9237-d6b2353fcb3b)
+Step 10: Configure the osTicket Configuration File
 
-![image](https://github.com/user-attachments/assets/8c11d930-2e88-48d8-a3c2-5d617448623c)
+1. Open File Explorer.
+2. Navigate to C:\inetpub\wwwroot\osTicket\include.
+3. Locate ost-sampleconfig.php.
+4. Rename the file to out-config.php.
+5. Right-click the renamed file and select Properties.
+6. Select the Security tab.
+7. Click Advanced.
+8. Configure temporary write permissions for the IIS application identity so the installer can update the configuration file.
+9. Click Apply, then OK.
 
-![image](https://github.com/user-attachments/assets/9ca88748-8338-4f1a-8e1c-196dcb0f0265)
 
-![image](https://github.com/user-attachments/assets/7ba3fbd4-62b5-48d5-9c52-cb46895d96f0)
-
-
-
-Step 10; Rename ost-sampleconfig.php
-
-- Go to the wwwroot folder in the File Explorer
-- Click osTicket -> include -> scroll to find 'ost-sampleconfig.php' and rename it 'ost-config.php' (simply remove the word 'sample')
-- Right click ost-config.php -> click Properties -> click Security (tab at the top
-- 0 -> click Advanced -> click Disable inheritance -> click pop up hyperlink that says 'Remove all inherited permissions-> click Add -> Select Principle -> type 'Everyone' in the object name field -> click Ok -> click 'Full Control' -> click ok -> click Apply and then Ok
 
 
 ![image](https://github.com/user-attachments/assets/20cacd3e-b483-4b29-9285-3510c6c30882)
