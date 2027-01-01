@@ -216,15 +216,36 @@ Step 6: Register PHP in IIS
   <img width="3024" height="4032" alt="IMG_3538" src="https://github.com/user-attachments/assets/62feb191-a2ea-4d9a-a5e5-6e5f2c3cc4cf" />
 
   
-  Step 7: Download and Install osTicket v1.15.8
+  Step 7: Download and Install osTicket
 
-  - When the osTicket file has downloaded, open the osTicket file
-  - Once inside the folder, open another File Explorer (the yellow folderon the taskbar) and go to This PC -> Windows (C;) -> inetpub -> wwwroot
-  - Once inside the wwwroot folder, drag the "upload" folder within the 'wwwroot' folder
-  - Right click the 'upload' within the wwwroot folder and rename it 'osTicket'
- 
-    ![image](https://github.com/user-attachments/assets/56ce4003-eceb-4b4b-a46b-dd9d5b2bc085)
+  1. Download osTicket v1.15.8.
+  2. Extract the downloaded ZIP file.
+  3. Locate the folder named upload.
+  4. Open File Explorer and navigate to C:\inetpub\wwwroot.
+  5. Copy the upload folder into the wwwroot directory.
+  6. Rename the copied folder to osTicket.
 
+<img width="3024" height="4032" alt="IMG_3544" src="https://github.com/user-attachments/assets/eb6b44cb-4262-4635-b8e9-7381fcd47def" />
+
+<img width="3024" height="4032" alt="IMG_3545" src="https://github.com/user-attachments/assets/4eaad57c-82d4-4400-bf85-21c3ce123672" />
+
+<img width="3024" height="4032" alt="IMG_3547" src="https://github.com/user-attachments/assets/a1c2b9f6-83e0-4455-8d3e-af36375db10f" />
+
+<img width="3024" height="4032" alt="IMG_3548" src="https://github.com/user-attachments/assets/bbf77ca7-001c-4e6b-8b08-df88b053766c" />
+
+ <img width="3024" height="4032" alt="IMG_3549" src="https://github.com/user-attachments/assets/6e365f02-c617-4445-abf6-2b7a0380e1c1" />
+
+ <img width="3024" height="4032" alt="IMG_3550" src="https://github.com/user-attachments/assets/ce4bab73-4ec3-4a25-9c78-8a5fbecba4a6" />
+
+ <img width="3024" height="4032" alt="IMG_3551" src="https://github.com/user-attachments/assets/2b6f5d84-9e6d-46eb-8223-b82c975c2913" />
+
+<img width="3024" height="4032" alt="IMG_3552" src="https://github.com/user-attachments/assets/63487aa4-fe4a-4501-a69a-9667de1886fc" />
+
+<img width="3024" height="4032" alt="IMG_3553" src="https://github.com/user-attachments/assets/7bcaef3a-0838-479e-8305-09cfe51c7741" />
+
+<img width="3024" height="4032" alt="IMG_3554" src="https://github.com/user-attachments/assets/b3789653-7cbf-43d2-ba26-b16ee7789efb" />
+
+<img width="3024" height="4032" alt="IMG_3555" src="https://github.com/user-attachments/assets/6ed18d6c-8c08-42a4-9ac4-365a4e17fbe5" />
 
 
 Step 8: Go back to IIS app
